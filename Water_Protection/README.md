@@ -28,8 +28,8 @@ These aren’t the only solutions, but these are some of the ideas that you can 
 | **Instrumentation** |Environmental sensors are implemented on campus to track indicators of sustainability, consumption, and pollution. |Arduinos, other sensors, and data analysis. Examples: electrical conductivity, Air quality, Traffic.
 
 ## Resources 
-- [UWaterloo Sustainability - Water Protection](#https://uwaterloo.ca/sustainability/water-protection)
-- [Environmental Data](#https://datahub.uwaterloo.ca/#landing) 
-- [Waterloo Institute for Social Innovation and Resilience](#https://uwaterloo.ca/waterloo-institute-for-social-innovation-and-resilience/)
-- [Uwaterloo Sustainability Data](#https://uwaterloo.ca/sustainability/operations/water) 
-- [Stormwater Management Plan](#https://media-002-ca.cdn.govstack.com/waterloo-013-ca/media/hsxhaqx3/stormwater-management-master-plan.pdf)
+- [UWaterloo Sustainability - Water Protection](https://uwaterloo.ca/sustainability/water-protection)
+- [Environmental Data](https://datahub.uwaterloo.ca/#landing) 
+- [Waterloo Institute for Social Innovation and Resilience](https://uwaterloo.ca/waterloo-institute-for-social-innovation-and-resilience/)
+- [Uwaterloo Sustainability Data](https://uwaterloo.ca/sustainability/operations/water) 
+- [Stormwater Management Plan](https://media-002-ca.cdn.govstack.com/waterloo-013-ca/media/hsxhaqx3/stormwater-management-master-plan.pdf)
