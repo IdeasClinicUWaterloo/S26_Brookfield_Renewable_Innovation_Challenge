@@ -27,10 +27,9 @@ These aren’t the only solutions, but these are some of the ideas that you can 
 | **Improve water fixtures across campus** |Modifying and refitting plumbing across campus  |Low flow faucets/shower heads 
 | **Instrumentation** |Environmental sensors are implemented on campus to track indicators of sustainability, consumption, and pollution. |Arduinos, other sensors, and data analysis. Examples: electrical conductivity, Air quality, Traffic.
 
-## Resources
-- https://uwaterloo.ca/sustainability/education-and-research   
-- https://uwaterloo.ca/sustainability/water-protection 
-- https://datahub.uwaterloo.ca/#landing 
-- https://uwaterloo.ca/waterloo-institute-for-social-innovation-and-resilience/ 
-- https://uwaterloo.ca/sustainability/operations/water  
-- https://media-002-ca.cdn.govstack.com/waterloo-013-ca/media/hsxhaqx3/stormwater-management-master-plan.pdf 
+## Resources 
+- [UWaterloo Sustainability - Water Protection](#https://uwaterloo.ca/sustainability/water-protection)
+- [Environmental Data](#https://datahub.uwaterloo.ca/#landing) 
+- [Waterloo Institute for Social Innovation and Resilience](#https://uwaterloo.ca/waterloo-institute-for-social-innovation-and-resilience/)
+- [Uwaterloo Sustainability Data](#https://uwaterloo.ca/sustainability/operations/water) 
+- [Stormwater Management Plan](#https://media-002-ca.cdn.govstack.com/waterloo-013-ca/media/hsxhaqx3/stormwater-management-master-plan.pdf)
