@@ -4,7 +4,7 @@
 - [Problem Introduction](#problem-introduction)
 - [Challenge Description](#challenge-description)
 - [Campus Sustainability Goals](#campus-sustainability-goals)
-- [Subproblems](#subproblems)
+- [Subproblems](#sub-problems)
     - [Building Performance](#building-performance)
     - [Sustainable Energy Systems](#sustainable-energy-systems)
     - [Sustainable Transportation Systems](#sustainable-transportation-systems)
