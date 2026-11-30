@@ -127,7 +127,7 @@ Your presentation must include:
 | 6:50pm | Team formation and team contract |
 | 7:00pm | Dinner |
 
-### Saturday, March 6 | 9am-5pm 
+### Saturday, March 6 | 9:00am-5:00pm 
 | Time | Activities |
 | --- | --- |
 | 9:00pm | Official start  |
@@ -140,15 +140,15 @@ Your presentation must include:
 | 4:00pm | Elevator pitches with Brookfield  |
 | 5:00pm | Day ends |
 
-### Sunday, March 7 | 9am-5pm 
+### Sunday, March 7 | 9:00am-5:00pm 
 | Time | Activities |
 | --- | --- |
 | 9:00pm | Project Work |
-| 10:00pm | Brookfield “Office Hours”  |
+| 10:00pm | Brookfield “Office Hours” |
 | 12:00pm | Lunch |
 | 2:00pm | Judging begins |
 | 4:30pm | Award announcements |
-| 5:00pm | Day ends  |
+| 5:00pm | Day ends |
 
 ## Judging Criteria
 ### Ideation:
