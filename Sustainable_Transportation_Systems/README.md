@@ -29,7 +29,6 @@ These aren’t the only solutions, but these are some of the ideas that you can 
 | **On-demand robo taxi system** | Develop software that dynamically routes shared vehicles based on real-time ride requests. | <ul><li>Smart route planning applications template</li><li>Waterloo statistics of student residence clusters</li><li>Simulation platforms (MATSim / SUMO)</li></ul> |
 | **Electric bike / scooter sharing** | Automated bike-sharing system that allows students to rent electric bikes from campus stations and return them the following day. | <ul><li>IoT hardware for bike locks & stations</li><li>Mobile app development (React Native, Flutter)</li><li>Interactive dashboards (Tableau, Power BI, Dash)</li><li>Payment gateway integration (Stripe, PayPal)</li></ul> |
 
-
 ## Resources
 - [Transportation data | Sustainability | University of Waterloo](https://uwaterloo.ca/sustainability/our-progress/transportation-data)
 - [Sustainable Transportation – Cycling](https://uwaterloo.ca/sustainable-transportation/getting-to-campus/cycling)
