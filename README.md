@@ -117,41 +117,72 @@ Your presentation must include:
 - Disclosure of how genAI tools were used for any task during the Challenge. 
 - Make sure you pay attention to the judging criteria when you are putting your presentation together! 
 
-From each group, please submit the group number, solution title and description, and your presentation slides using [this form](https://forms.office.com/r/xAKjnD8DTv).
+## Schedule and Logistics
+### Friday, March 5 | 5:30pm-7:30pm | 
+| Time | Activities |
+| --- | --- |
+| 5:45pm | Introduction to challenge from Brookfield  |
+| 6:00pm | Introduction from UW Sustainability Office |
+| 6:20pm | Problem and goal selection |
+| 6:50pm | Team formation and team contract |
+| 7:00pm | Dinner |
+
+### Saturday, March 6 | 9am-5pm |  
+| Time | Activities |
+| --- | --- |
+| 9:00pm | Official start  |
+| 9:30pm  | Brookfield workshop |
+| 10:00pm | Optional 15-min workshops (Topics TBD) |
+| 10:30pm | Site visits |
+| 11:00pm| Project work |
+| 12:00pm | Lunch |
+| 1:00pm | Brookfield “Office Hours” |
+| 4:00pm | Elevator pitches with Brookfield  |
+| 5:00pm | Day ends |
+
+### Sunday, March 7 | 9am-5pm | 
+| Time | Activities |
+| --- | --- |
+| 9:00pm | Project Work |
+| 10:00pm | Brookfield “Office Hours”  |
+| 12:00pm | Lunch |
+| 2:00pm | Judging begins |
+| 4:30pm | Award announcements |
+| 5:00pm | Day ends  |
 
 ## Judging Criteria
-Ideation:
+### Ideation:
 | Category | What judges are looking for | Score |
 | --- | --- | --- |
 | Justification | Why is this problem worth solving?  | /10 |
 | Innovation | How innovative is the solution? | /10 |
 
-Execution: 
+### Execution: 
 | Category | What judges are looking for | Score |
 | --- | --- | --- |
 | Feasibility | Is the solution technically feasible? Is there precedence for the proposed design?   | /10 |
 | Deployability | Can the idea be plausibly implemented in 3-5 years? Is the solution easy to implement? | /10 |
 | Non-technical criteria | Have they considered non-technical criteria (e.g. aesthetics, impacts on health, culture, policy, inclusivity, etc.). Does the solution meet the needs of campus users?  | /10 |
 
-Impact:
+### Impact:
 | Category | What judges are looking for | Score |
 | --- | --- | --- |
 | Impact| How impactful is the solution on campus sustainability goals in the short, medium, and long term? | /10 |
 | Use of data | How is impact measured? What data were used?  | /10 |
 | Economic efficiency | Does the project achieve strong “bang for the buck”? What are the capital costs? What are the impacts upon operating costs? | /10 |
 
-Demo/Pitch/Presentation:  
+### Demo/Pitch/Presentation:  
 | Category | What judges are looking for | Score |
 | --- | --- | --- |
 | Clarity | How clear was the presentation in terms of explanation? | /10 |
 | Depth| as the extent of the team's knowledge thoroughly expressed? | /10 |
 
-SDGs:  
+### SDGs:  
 | Category | What judges are looking for | Score |
 | --- | --- | --- |
 | Inclusion | Were the relevant SDGs to their project included in the presentation? Was the relevance explained and/or clear?  | /10 |
 
-AI Usage:
+### AI Usage:
 | Category | What judges are looking for | Score |
 | --- | --- | --- |
 | AI Usage | How significant was GenAI in the team's development of their solution or in the functionality of the solution? | /10 |
