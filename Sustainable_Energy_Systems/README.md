@@ -13,13 +13,13 @@ University campuses rely on a range of energy sources—including electricity, n
   - [Eric D. Soulis Weather Station](#eric-d-soulis-weather-station)
 
 ## Challenge 
-Develop a feasible strategy to improve the sustainability of energy systems at the University of Waterloo. Teams will analyze how campus energy use varies with weather and assess opportunities to integrate renewable energy sources such as geothermal or solar. The challenge evaluates how these systems can reduce emissions, manage peak demand, and improve energy efficiency within existing campus infrastructure.  
+Develop a feasible strategy to  improve the sustainability of energy systems at the University of Waterloo. Teams will analyze how campus energy use varies with weather and assess opportunities to integrate renewable energy sources such as geothermal or solar. The challenge evaluates how these systems can reduce emissions, manage peak demand, and improve energy efficiency within existing campus infrastructure.  
 
 In addition to energy performance, teams should consider how energy system decisions can support thriving ecosystems on campus. Examples may include integrating renewable energy systems in ways that minimize impacts on natural habitats, incorporating native vegetation and pollinator-friendly landscaping around energy installations, improving stormwater management, restoring ecological functions on underutilized land, or selecting infrastructure locations that protect biodiversity and watershed health. Teams should consider how the transition to sustainable energy can contribute not only to climate goals but also to healthier and more resilient natural environments. 
 
 Your proposal should balance environmental benefits, technical feasibility, cost-effectiveness, and long-term performance. Consider how your solution can help the university reduce reliance on fossil fuels while providing additional benefits to the campus community, such as increased energy security, educational opportunities, improved land stewardship, and enhanced ecological health. 
 
-You need to communicate the details of your design to the judges. Your solution could include drawings, models, simulations, prototypes, or anything you think is useful for communicating your ideas. Please refer to the judging rubric and presentation instructions when planning your final presentation to the judges.
+You need to communicate the details of your design to the judges. Your solution could include drawings, models, simulations, prototypes, or anything you think is useful for communicating your ideas. Please refer to the judging rubric and presentation instructions when planning your final presentation to the judges. 
 
 ## Potential Solutions
 These aren’t the only solutions, but these are some of the ideas that you can take inspiration from. Feel free to mix and match any potential solutions if you feel that it is appropriate.
