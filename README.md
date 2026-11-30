@@ -42,7 +42,7 @@ Thriving ecosystems are healthy, diverse natural environments that support biodi
 ## Sub-Problems
 Your team will need to select one (or more) sub-problems to address. Your proposed solution will live at the intersection of your chosen sustainability goal(s) and at least one of the sub-problems listed below. 
 
-## 🏘 Building Performance
+## Building Performance
 
 ### Challenge A
 You are tasked with selecting a University of Waterloo building and proposing a retrofit strategy to significantly reduce its energy consumption and carbon footprint. Whether you’re upgrading an aging "classic" like MC or optimizing a newer facility like E7 for extreme weather, your solution must maintain occupant comfort and operational functionality. Beyond just saving energy, your proposal should consider cost-effectiveness, human accessibility, and broader campus benefits, culminating in a pitch or prototype for judging.
@@ -57,7 +57,7 @@ For more information and a step-by-step guide on how to implement various tools 
 
 ---
 
-## ⚡ Sustainable Energy Systems
+## Sustainable Energy Systems
 
 Around the world, institutions are working to transition toward more sustainable energy systems in response to the growing impacts of climate change, habitat loss, and resource depletion. As non-renewable energy sources become increasingly scarce and costly, the urgency to adopt cleaner, more reliable alternatives continues to grow. Universities, as centres of research and innovation, play a critical role in leading this transition. 
 
@@ -72,7 +72,7 @@ For more information and a step-by-step guide on how to implement various tools 
 
 ---
 
-## 🚗 Sustainable Transportation Systems  
+## Sustainable Transportation Systems  
 
 The University of Waterloo is working to reconcile the need for reliable campus-wide mobility with its environmental goals, specifically targeting a 25% reduction in fleet fossil fuel consumption from 2015 levels. As the campus grows, the university must address air pollution and the "first and last mile" connectivity gaps that often lead students and staff to rely on carbon-intensive personal vehicles.
 
@@ -84,7 +84,7 @@ For more information and a step-by-step guide on how to implement various tools 
 
 ---
 
-## 💧 Water Protection
+## Water Protection
 Water has become a pressing problem in the last decades, with experts warning that human activities causing pollution and climate change are drastically changing the water cycles we depend on for life. Water is one of the University of Waterloo's most important resources, supporting building operations, research activities, cooling and heating infrastructure, laboratories, residence facilities, landscaping, and daily campus life. In 2025, the University used approximately 648,936 m³ of water, representing a significant demand on regional water resources. Moreover, the Region of Waterloo is currently facing a water capacity crisis which led to the halting of new development in the region in 2026.  We need to find ways to make water consumption more sustainable, to ensure food and water security and the continuation of life.
 
 ### Challenge
