@@ -118,7 +118,7 @@ Your presentation must include:
 - Make sure you pay attention to the judging criteria when you are putting your presentation together! 
 
 ## Schedule and Logistics
-### Friday, March 5 | 5:30pm-7:30pm | 
+### Friday, March 5 | 5:30pm-7:30pm 
 | Time | Activities |
 | --- | --- |
 | 5:45pm | Introduction to challenge from Brookfield  |
@@ -127,7 +127,7 @@ Your presentation must include:
 | 6:50pm | Team formation and team contract |
 | 7:00pm | Dinner |
 
-### Saturday, March 6 | 9am-5pm |  
+### Saturday, March 6 | 9am-5pm 
 | Time | Activities |
 | --- | --- |
 | 9:00pm | Official start  |
@@ -140,7 +140,7 @@ Your presentation must include:
 | 4:00pm | Elevator pitches with Brookfield  |
 | 5:00pm | Day ends |
 
-### Sunday, March 7 | 9am-5pm | 
+### Sunday, March 7 | 9am-5pm 
 | Time | Activities |
 | --- | --- |
 | 9:00pm | Project Work |
